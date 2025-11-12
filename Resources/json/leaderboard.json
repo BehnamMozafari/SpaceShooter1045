@@ -5,38 +5,38 @@
     },
     "score1": {
         "name": "PLAYER",
-        "score": 2150
+        "score": 3100
     },
     "score2": {
         "name": "PLAYER",
-        "score": 1700
+        "score": 2150
     },
     "score3": {
         "name": "PLAYER",
-        "score": 1300
+        "score": 1700
     },
     "score4": {
         "name": "PLAYER",
-        "score": 750
+        "score": 1300
     },
     "score5": {
         "name": "PLAYER",
-        "score": 450
+        "score": 750
     },
     "score6": {
         "name": "PLAYER",
-        "score": 400
+        "score": 450
     },
     "score7": {
         "name": "PLAYER",
-        "score": 350
+        "score": 400
     },
     "score8": {
         "name": "PLAYER",
-        "score": 300
+        "score": 350
     },
     "score9": {
         "name": "PLAYER",
-        "score": 250
+        "score": 300
     }
 }
